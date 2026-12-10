@@ -1,0 +1,8 @@
+<resources>
+    <!-- Sempre escuro, independente do tema do sistema. -->
+    <style name="Theme.Assistente" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/background</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+</resources>
